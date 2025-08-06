@@ -1,0 +1,27 @@
+{
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 3976.96,
+      "justification": "Strong contributor with exceptional performance, good tenure (includes \u20b915.21 optimized redistribution)"
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 1003.84,
+      "justification": "Developing contributor with potential for growth (includes \u20b93.84 optimized redistribution)"
+    },
+    {
+      "id": "A3",
+      "assignedDiscount": 5019.2,
+      "justification": "Top performer with exceptional performance, significant experience (includes \u20b919.20 optimized redistribution)"
+    }
+  ],
+  "summary": {
+    "total_allocated": 10000.0,
+    "remaining_kitty": 0.0,
+    "agent_count": 3,
+    "utilization_rate": 100.0,
+    "optimization_applied": "proportional",
+    "target_achieved": true
+  }
+}
